@@ -1,17 +1,16 @@
 {
-  "generated_at": "2026-12-07T13:07:04.104434+00:00",
-  "verified_time": "8:07 AM",
-  "report_date": "2026-12-07",
-  "brand_count": 33,
+  "generated_at": "2026-12-08T13:06:40.402939+00:00",
+  "verified_time": "8:06 AM",
+  "report_date": "2026-12-08",
+  "brand_count": 35,
   "brands": [
     {
       "name": "Neighborgoods",
-      "deal_count": 7,
+      "deal_count": 6,
       "dispensaries": [
         "Queen City Cannabis - Harrison",
         "Queen City Cannabis - Norwood",
         "Shangri-La Cincinnati",
-        "Shangri-La Monroe Superstore",
         "Shangri-La Monroe West"
       ],
       "categories": [
@@ -80,27 +79,6 @@
       }
     },
     {
-      "name": "G Brand",
-      "deal_count": 4,
-      "dispensaries": [
-        "The Garden - Camp Washington"
-      ],
-      "categories": [
-        "Flower"
-      ],
-      "best_discount": 46,
-      "cheapest": {
-        "product": "Garden Cake Smalls 14.15g SKU 4094",
-        "price": 49.0,
-        "original_price": 90.0,
-        "on_sale": true,
-        "discount_pct": 46,
-        "category": "Flower",
-        "dispensary": "The Garden - Camp Washington",
-        "url": "https://thegardendispo.com/stores/camp-washington-cincinnati"
-      }
-    },
-    {
       "name": "Eden's Trees",
       "deal_count": 4,
       "dispensaries": [
@@ -110,11 +88,11 @@
       "categories": [
         "Concentrates",
         "Edibles",
-        "Vapes"
+        "Flower"
       ],
       "best_discount": 40,
       "cheapest": {
-        "product": "Mango Gummies 10pk 100mg",
+        "product": "Pineapple Coconut Gummies 10pk 100mg",
         "price": 13.0,
         "original_price": 20.0,
         "on_sale": true,
@@ -129,6 +107,7 @@
       "deal_count": 4,
       "dispensaries": [
         "Shangri-La Cincinnati",
+        "Shangri-La Monroe Superstore",
         "Shangri-La Monroe West"
       ],
       "categories": [
@@ -148,96 +127,24 @@
       }
     },
     {
-      "name": "Riviera Creek",
-      "deal_count": 4,
-      "dispensaries": [
-        "Queen City Cannabis - Harrison",
-        "Shangri-La Monroe Superstore",
-        "The Landing - Cincinnati"
-      ],
-      "categories": [
-        "Concentrates"
-      ],
-      "best_discount": 40,
-      "cheapest": {
-        "product": "Stambaugh GC .5g Ice Hash",
-        "price": 13.8,
-        "original_price": 23.0,
-        "on_sale": true,
-        "discount_pct": 40,
-        "category": "Concentrates",
-        "dispensary": "Queen City Cannabis - Harrison",
-        "url": "https://queenccanna.com"
-      }
-    },
-    {
-      "name": "Wellspring Fields",
-      "deal_count": 4,
-      "dispensaries": [
-        "Queen City Cannabis - Harrison",
-        "Shangri-La Monroe Superstore"
-      ],
-      "categories": [
-        "Edibles",
-        "Flower"
-      ],
-      "best_discount": 40,
-      "cheapest": {
-        "product": "Wellspring Fields Sun Sugar-Free Lemon Seltzer 10mg Beverage",
-        "price": 3.6,
-        "original_price": 6.0,
-        "on_sale": true,
-        "discount_pct": 40,
-        "category": "Edibles",
-        "dispensary": "Queen City Cannabis - Harrison",
-        "url": "https://queenccanna.com"
-      }
-    },
-    {
-      "name": "Butterfly Effect by Grow Ohio",
-      "deal_count": 4,
-      "dispensaries": [
-        "Locals Cannabis - Cincinnati",
-        "Queen City Cannabis - Norwood"
-      ],
-      "categories": [
-        "Concentrates",
-        "Flower",
-        "Tinctures",
-        "Vapes"
-      ],
-      "best_discount": 30,
-      "cheapest": {
-        "product": "Butterfly Effect 1:1 CBD 220mg Tincture",
-        "price": 23.8,
-        "original_price": 34.0,
-        "on_sale": true,
-        "discount_pct": 30,
-        "category": "Tinctures",
-        "dispensary": "Queen City Cannabis - Norwood",
-        "url": "https://queenccanna.com/norwood/"
-      }
-    },
-    {
-      "name": "Firelands Scientific",
+      "name": "G Brand",
       "deal_count": 3,
       "dispensaries": [
-        "The Landing - Cincinnati"
+        "The Garden - Camp Washington"
       ],
       "categories": [
-        "Edibles",
-        "Pre-Rolls"
+        "Flower"
       ],
-      "best_discount": 44,
+      "best_discount": 46,
       "cheapest": {
-        "product": "Firelands Scientific Mixed Berry Sun Bites Gummies 100mg [10pk]",
-        "price": 10.0,
-        "original_price": 18.0,
+        "product": "Garden OG Smalls 14.15g SKU 0840",
+        "price": 49.0,
+        "original_price": 90.0,
         "on_sale": true,
-        "discount_pct": 44,
-        "category": "Edibles",
-        "dispensary": "The Landing - Cincinnati",
-        "url": "https://www.thelandingdispensaries.com"
+        "discount_pct": 46,
+        "category": "Flower",
+        "dispensary": "The Garden - Camp Washington",
+        "url": "https://thegardendispo.com/stores/camp-washington-cincinnati"
       }
     },
     {
@@ -258,6 +165,30 @@
         "on_sale": true,
         "discount_pct": 40,
         "category": "Edibles",
+        "dispensary": "Queen City Cannabis - Harrison",
+        "url": "https://queenccanna.com"
+      }
+    },
+    {
+      "name": "HillFire",
+      "deal_count": 3,
+      "dispensaries": [
+        "Queen City Cannabis - Harrison",
+        "The Landing - Cincinnati"
+      ],
+      "categories": [
+        "Flower",
+        "Pre-Rolls",
+        "Vapes"
+      ],
+      "best_discount": 40,
+      "cheapest": {
+        "product": "Hillfire Acapulco Gold 1g Cartridge",
+        "price": 19.2,
+        "original_price": 32.0,
+        "on_sale": true,
+        "discount_pct": 40,
+        "category": "Vapes",
         "dispensary": "Queen City Cannabis - Harrison",
         "url": "https://queenccanna.com"
       }
@@ -284,24 +215,94 @@
       }
     },
     {
-      "name": "Supply",
+      "name": "R.O.",
       "deal_count": 3,
       "dispensaries": [
-        "Queen City Cannabis - Harrison"
+        "Shangri-La Cincinnati",
+        "Shangri-La Monroe Superstore",
+        "Shangri-La Monroe West"
       ],
       "categories": [
+        "Pre-Rolls",
         "Vapes"
       ],
       "best_discount": 40,
       "cheapest": {
-        "product": "Supply Purple Punch .5g Cartridge",
-        "price": 16.8,
-        "original_price": 28.0,
+        "product": "Roll One Single Serve Unit PPLS & BNNS (H) 1g Pre-Roll 2-Pack (0.5g x 2)",
+        "price": 10.4,
+        "original_price": 13.0,
+        "on_sale": true,
+        "discount_pct": 20,
+        "category": "Pre-Rolls",
+        "dispensary": "Shangri-La Monroe Superstore",
+        "url": "https://shangriladispensaries.com"
+      }
+    },
+    {
+      "name": "Riviera Creek",
+      "deal_count": 3,
+      "dispensaries": [
+        "Queen City Cannabis - Harrison",
+        "The Landing - Cincinnati"
+      ],
+      "categories": [
+        "Concentrates"
+      ],
+      "best_discount": 40,
+      "cheapest": {
+        "product": "Stambaugh GC .5g Ice Hash",
+        "price": 13.8,
+        "original_price": 23.0,
         "on_sale": true,
         "discount_pct": 40,
-        "category": "Vapes",
+        "category": "Concentrates",
         "dispensary": "Queen City Cannabis - Harrison",
         "url": "https://queenccanna.com"
+      }
+    },
+    {
+      "name": "Butterfly Effect by Grow Ohio",
+      "deal_count": 3,
+      "dispensaries": [
+        "Locals Cannabis - Cincinnati",
+        "Queen City Cannabis - Norwood"
+      ],
+      "categories": [
+        "Concentrates",
+        "Tinctures",
+        "Vapes"
+      ],
+      "best_discount": 30,
+      "cheapest": {
+        "product": "Butterfly Effect 1:1 CBD 220mg Tincture",
+        "price": 23.8,
+        "original_price": 34.0,
+        "on_sale": true,
+        "discount_pct": 30,
+        "category": "Tinctures",
+        "dispensary": "Queen City Cannabis - Norwood",
+        "url": "https://queenccanna.com/norwood/"
+      }
+    },
+    {
+      "name": "Firelands Scientific",
+      "deal_count": 2,
+      "dispensaries": [
+        "The Landing - Cincinnati"
+      ],
+      "categories": [
+        "Edibles"
+      ],
+      "best_discount": 44,
+      "cheapest": {
+        "product": "Firelands Scientific Mixed Berry Sun Bites Gummies 100mg [10pk]",
+        "price": 10.0,
+        "original_price": 18.0,
+        "on_sale": true,
+        "discount_pct": 44,
+        "category": "Edibles",
+        "dispensary": "The Landing - Cincinnati",
+        "url": "https://www.thelandingdispensaries.com"
       }
     },
     {
@@ -322,6 +323,49 @@
         "on_sale": true,
         "discount_pct": 43,
         "category": "Topicals",
+        "dispensary": "The Garden - Camp Washington",
+        "url": "https://thegardendispo.com/stores/camp-washington-cincinnati"
+      }
+    },
+    {
+      "name": "Wyld",
+      "deal_count": 2,
+      "dispensaries": [
+        "The Garden - Camp Washington"
+      ],
+      "categories": [
+        "Edibles"
+      ],
+      "best_discount": 42,
+      "cheapest": {
+        "product": "Pomegranate (1:1 THC:CBD) Gummies 10pk 100mg",
+        "price": 14.0,
+        "original_price": 24.0,
+        "on_sale": true,
+        "discount_pct": 42,
+        "category": "Edibles",
+        "dispensary": "The Garden - Camp Washington",
+        "url": "https://thegardendispo.com/stores/camp-washington-cincinnati"
+      }
+    },
+    {
+      "name": "King City Gardens",
+      "deal_count": 2,
+      "dispensaries": [
+        "The Garden - Camp Washington",
+        "The Garden - Sycamore"
+      ],
+      "categories": [
+        "Vapes"
+      ],
+      "best_discount": 41,
+      "cheapest": {
+        "product": "Tropical Z Liquid Diamond Disposable 1g",
+        "price": 29.0,
+        "original_price": 49.0,
+        "on_sale": true,
+        "discount_pct": 41,
+        "category": "Vapes",
         "dispensary": "The Garden - Camp Washington",
         "url": "https://thegardendispo.com/stores/camp-washington-cincinnati"
       }
@@ -349,25 +393,25 @@
       }
     },
     {
-      "name": "King City Gardens",
+      "name": "Later Days",
       "deal_count": 2,
       "dispensaries": [
-        "The Garden - Sycamore"
+        "Queen City Cannabis - Harrison"
       ],
       "categories": [
         "Flower",
-        "Vapes"
+        "Pre-Rolls"
       ],
       "best_discount": 40,
       "cheapest": {
-        "product": "Dulce De Uva Smalls 3.5G",
-        "price": 22.8,
-        "original_price": 38.0,
+        "product": "Later Days Melonade 1g Pre-Roll",
+        "price": 6.0,
+        "original_price": 10.0,
         "on_sale": true,
         "discount_pct": 40,
-        "category": "Flower",
-        "dispensary": "The Garden - Sycamore",
-        "url": "https://thegardendispo.com/stores/sycamore-township-cincinnati"
+        "category": "Pre-Rolls",
+        "dispensary": "Queen City Cannabis - Harrison",
+        "url": "https://queenccanna.com"
       }
     },
     {
@@ -393,70 +437,24 @@
       }
     },
     {
-      "name": "R.O.",
-      "deal_count": 2,
-      "dispensaries": [
-        "Shangri-La Cincinnati",
-        "Shangri-La Monroe West"
-      ],
-      "categories": [
-        "Vapes"
-      ],
-      "best_discount": 40,
-      "cheapest": {
-        "product": "Roll One Cartridge 9LB HMMR (I) 1g",
-        "price": 24.0,
-        "original_price": 40.0,
-        "on_sale": true,
-        "discount_pct": 40,
-        "category": "Vapes",
-        "dispensary": "Shangri-La Cincinnati",
-        "url": "https://shangriladispensaries.com"
-      }
-    },
-    {
-      "name": "RYTHM",
+      "name": "Supply",
       "deal_count": 2,
       "dispensaries": [
         "Queen City Cannabis - Harrison"
       ],
       "categories": [
-        "Concentrates",
         "Vapes"
       ],
       "best_discount": 40,
       "cheapest": {
-        "product": "Rythm EverCrisp 1g Live Resin",
-        "price": 30.0,
-        "original_price": 50.0,
+        "product": "Supply Purple Punch .5g Cartridge",
+        "price": 16.8,
+        "original_price": 28.0,
         "on_sale": true,
         "discount_pct": 40,
-        "category": "Concentrates",
+        "category": "Vapes",
         "dispensary": "Queen City Cannabis - Harrison",
         "url": "https://queenccanna.com"
-      }
-    },
-    {
-      "name": "UB Good",
-      "deal_count": 2,
-      "dispensaries": [
-        "Queen City Cannabis - Harrison",
-        "Shangri-La Monroe Superstore"
-      ],
-      "categories": [
-        "Tinctures",
-        "Vapes"
-      ],
-      "best_discount": 40,
-      "cheapest": {
-        "product": "UB Good Cartridge PSTR BDTM Live Resin (I) 0.5g",
-        "price": 26.0,
-        "original_price": 40.0,
-        "on_sale": true,
-        "discount_pct": 35,
-        "category": "Vapes",
-        "dispensary": "Shangri-La Monroe Superstore",
-        "url": "https://shangriladispensaries.com"
       }
     },
     {
@@ -471,7 +469,7 @@
       ],
       "best_discount": 35,
       "cheapest": {
-        "product": "Gron: Tropical Twist Mega Gummies 10pk 100mg",
+        "product": "Tropical Twist MEGA THC Indica",
         "price": 13.0,
         "original_price": 20.0,
         "on_sale": true,
@@ -482,7 +480,70 @@
       }
     },
     {
-      "name": "Wondergrove",
+      "name": "Ancient Roots",
+      "deal_count": 1,
+      "dispensaries": [
+        "Shangri-La Monroe West"
+      ],
+      "categories": [
+        "Concentrates"
+      ],
+      "best_discount": 50,
+      "cheapest": {
+        "product": "Ancient Roots OGKB v2.1 x FRY + JM PCK #2 Live Rosin Badder (H) 1g",
+        "price": 35.0,
+        "original_price": 70.0,
+        "on_sale": true,
+        "discount_pct": 50,
+        "category": "Concentrates",
+        "dispensary": "Shangri-La Monroe West",
+        "url": "https://shangriladispensaries.com"
+      }
+    },
+    {
+      "name": "Seed & Strain",
+      "deal_count": 1,
+      "dispensaries": [
+        "Shangri-La Monroe Superstore"
+      ],
+      "categories": [
+        "Vapes"
+      ],
+      "best_discount": 50,
+      "cheapest": {
+        "product": "Seed & Strain Cartridge TR RJ 0.5g",
+        "price": 35.0,
+        "original_price": 70.0,
+        "on_sale": true,
+        "discount_pct": 50,
+        "category": "Vapes",
+        "dispensary": "Shangri-La Monroe Superstore",
+        "url": "https://shangriladispensaries.com"
+      }
+    },
+    {
+      "name": "Tasteology",
+      "deal_count": 1,
+      "dispensaries": [
+        "Shangri-La Monroe Superstore"
+      ],
+      "categories": [
+        "Edibles"
+      ],
+      "best_discount": 50,
+      "cheapest": {
+        "product": "Tasteology Gummies Sour Mango Guava 100mg",
+        "price": 10.0,
+        "original_price": 20.0,
+        "on_sale": true,
+        "discount_pct": 50,
+        "category": "Edibles",
+        "dispensary": "Shangri-La Monroe Superstore",
+        "url": "https://shangriladispensaries.com"
+      }
+    },
+    {
+      "name": "Khalifa",
       "deal_count": 1,
       "dispensaries": [
         "The Garden - Camp Washington"
@@ -490,13 +551,13 @@
       "categories": [
         "Flower"
       ],
-      "best_discount": 65,
+      "best_discount": 41,
       "cheapest": {
-        "product": "Loricorn 14.15g",
-        "price": 49.0,
-        "original_price": 140.0,
+        "product": "Khalifa Mints 3.5g",
+        "price": 32.0,
+        "original_price": 54.0,
         "on_sale": true,
-        "discount_pct": 65,
+        "discount_pct": 41,
         "category": "Flower",
         "dispensary": "The Garden - Camp Washington",
         "url": "https://thegardendispo.com/stores/camp-washington-cincinnati"
@@ -524,66 +585,45 @@
       }
     },
     {
-      "name": "Edie Parker",
+      "name": "RYTHM",
       "deal_count": 1,
       "dispensaries": [
         "Queen City Cannabis - Harrison"
       ],
       "categories": [
-        "Vapes"
+        "Concentrates"
       ],
       "best_discount": 40,
       "cheapest": {
-        "product": "Edie Parker Pineapple Swirl .5g Cartridge",
-        "price": 18.0,
-        "original_price": 30.0,
+        "product": "Rythm EverCrisp 1g Live Resin",
+        "price": 30.0,
+        "original_price": 50.0,
         "on_sale": true,
         "discount_pct": 40,
-        "category": "Vapes",
+        "category": "Concentrates",
         "dispensary": "Queen City Cannabis - Harrison",
         "url": "https://queenccanna.com"
       }
     },
     {
-      "name": "Later Days",
+      "name": "UB Good",
       "deal_count": 1,
       "dispensaries": [
         "Queen City Cannabis - Harrison"
       ],
       "categories": [
-        "Pre-Rolls"
+        "Tinctures"
       ],
       "best_discount": 40,
       "cheapest": {
-        "product": "Later Days Melonade 1g Pre-Roll",
-        "price": 6.0,
-        "original_price": 10.0,
+        "product": "UB Good Relief 1:20 CBD 110mg Tincture",
+        "price": 26.4,
+        "original_price": 44.0,
         "on_sale": true,
         "discount_pct": 40,
-        "category": "Pre-Rolls",
+        "category": "Tinctures",
         "dispensary": "Queen City Cannabis - Harrison",
         "url": "https://queenccanna.com"
-      }
-    },
-    {
-      "name": "Wyld",
-      "deal_count": 1,
-      "dispensaries": [
-        "The Garden - Camp Washington"
-      ],
-      "categories": [
-        "Edibles"
-      ],
-      "best_discount": 40,
-      "cheapest": {
-        "product": "Sour Tangerine Gummies 10pk 100mg",
-        "price": 12.0,
-        "original_price": 20.0,
-        "on_sale": true,
-        "discount_pct": 40,
-        "category": "Edibles",
-        "dispensary": "The Garden - Camp Washington",
-        "url": "https://thegardendispo.com/stores/camp-washington-cincinnati"
       }
     },
     {
@@ -650,27 +690,6 @@
       }
     },
     {
-      "name": "Tasteology",
-      "deal_count": 1,
-      "dispensaries": [
-        "Shangri-La Monroe Superstore"
-      ],
-      "categories": [
-        "Edibles"
-      ],
-      "best_discount": 35,
-      "cheapest": {
-        "product": "Tasteology Gummies Sour Mango Guava 100mg",
-        "price": 13.0,
-        "original_price": 20.0,
-        "on_sale": true,
-        "discount_pct": 35,
-        "category": "Edibles",
-        "dispensary": "Shangri-La Monroe Superstore",
-        "url": "https://shangriladispensaries.com"
-      }
-    },
-    {
       "name": "HEIR",
       "deal_count": 1,
       "dispensaries": [
@@ -692,24 +711,24 @@
       }
     },
     {
-      "name": "HillFire",
+      "name": "Wellspring Fields",
       "deal_count": 1,
       "dispensaries": [
-        "The Landing - Cincinnati"
+        "Shangri-La Monroe Superstore"
       ],
       "categories": [
         "Flower"
       ],
       "best_discount": 30,
       "cheapest": {
-        "product": "HillFire Sour Zoap 14.15g",
-        "price": 79.1,
-        "original_price": 113.0,
+        "product": "Wellspring Fields #34 (H) 2.83g",
+        "price": 18.2,
+        "original_price": 26.0,
         "on_sale": true,
         "discount_pct": 30,
         "category": "Flower",
-        "dispensary": "The Landing - Cincinnati",
-        "url": "https://www.thelandingdispensaries.com"
+        "dispensary": "Shangri-La Monroe Superstore",
+        "url": "https://shangriladispensaries.com"
       }
     },
     {
@@ -729,6 +748,27 @@
         "on_sale": true,
         "discount_pct": 26,
         "category": "Pre-Rolls",
+        "dispensary": "Locals Cannabis - Cincinnati",
+        "url": "https://localscannabis.com/stores/locals-dispensary-cincinnati"
+      }
+    },
+    {
+      "name": "Cheech & Chong",
+      "deal_count": 1,
+      "dispensaries": [
+        "Locals Cannabis - Cincinnati"
+      ],
+      "categories": [
+        "Flower"
+      ],
+      "best_discount": 26,
+      "cheapest": {
+        "product": "Cheech & Chong Yesca (Buds) 3.5g Hybrid",
+        "price": 44.4,
+        "original_price": 60.0,
+        "on_sale": true,
+        "discount_pct": 26,
+        "category": "Flower",
         "dispensary": "Locals Cannabis - Cincinnati",
         "url": "https://localscannabis.com/stores/locals-dispensary-cincinnati"
       }

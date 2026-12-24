@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T13:09:17.142040+00:00",
+  "generated_at": "2026-12-24T13:09:29.998184+00:00",
   "verified_time": "8:09 AM",
-  "report_date": "2026-12-23",
-  "brand_count": 32,
+  "report_date": "2026-12-24",
+  "brand_count": 29,
   "brands": [
     {
       "name": "Modern Flower",
-      "deal_count": 10,
+      "deal_count": 13,
       "dispensaries": [
         "Shangri-La Cincinnati",
         "Shangri-La Monroe West",
@@ -15,13 +15,14 @@
       ],
       "categories": [
         "Concentrates",
-        "Pre-Rolls"
+        "Pre-Rolls",
+        "Vapes"
       ],
-      "best_discount": 40,
+      "best_discount": 41,
       "cheapest": {
-        "product": "Apples & Bananas THCA Infused Pre-Roll 1g",
-        "price": 14.3,
-        "original_price": 22.0,
+        "product": "Yeti Breath Pre-Rolls .5g 2pk",
+        "price": 10.4,
+        "original_price": 16.0,
         "on_sale": true,
         "discount_pct": 35,
         "category": "Pre-Rolls",
@@ -30,8 +31,34 @@
       }
     },
     {
-      "name": "UB Good",
+      "name": "Neighborgoods",
       "deal_count": 10,
+      "dispensaries": [
+        "Queen City Cannabis - Harrison",
+        "Queen City Cannabis - Norwood",
+        "Shangri-La Cincinnati",
+        "Shangri-La Monroe West"
+      ],
+      "categories": [
+        "Edibles",
+        "Flower",
+        "Pre-Rolls"
+      ],
+      "best_discount": 57,
+      "cheapest": {
+        "product": "Neighborgoods Mixed Indica 1g Pre-Roll",
+        "price": 6.0,
+        "original_price": 10.0,
+        "on_sale": true,
+        "discount_pct": 40,
+        "category": "Pre-Rolls",
+        "dispensary": "Queen City Cannabis - Norwood",
+        "url": "https://queenccanna.com/norwood/"
+      }
+    },
+    {
+      "name": "UB Good",
+      "deal_count": 9,
       "dispensaries": [
         "Shangri-La Cincinnati",
         "Shangri-La Monroe Superstore",
@@ -44,61 +71,62 @@
       ],
       "best_discount": 40,
       "cheapest": {
-        "product": "UB Good Gummies Razzzberry 1:1 CBN:THC (I) (10pk) 100mg",
+        "product": "UB Good Gummies Wild Berry Hibiscus Go (H) (10pk) 100mg",
         "price": 12.0,
         "original_price": 20.0,
         "on_sale": true,
         "discount_pct": 40,
         "category": "Edibles",
-        "dispensary": "Shangri-La Cincinnati",
-        "url": "https://shangriladispensaries.com"
-      }
-    },
-    {
-      "name": "Neighborgoods",
-      "deal_count": 9,
-      "dispensaries": [
-        "Queen City Cannabis - Harrison",
-        "Queen City Cannabis - Norwood",
-        "Shangri-La Cincinnati",
-        "Shangri-La Monroe West"
-      ],
-      "categories": [
-        "Flower",
-        "Pre-Rolls"
-      ],
-      "best_discount": 57,
-      "cheapest": {
-        "product": "Neighborgoods Single Serve Unit Multi Strain (S) 1g",
-        "price": 6.0,
-        "original_price": 10.0,
-        "on_sale": true,
-        "discount_pct": 40,
-        "category": "Pre-Rolls",
-        "dispensary": "Shangri-La Cincinnati",
-        "url": "https://shangriladispensaries.com"
-      }
-    },
-    {
-      "name": "Borealis",
-      "deal_count": 4,
-      "dispensaries": [
-        "Shangri-La Monroe Superstore",
-        "Shangri-La Monroe West"
-      ],
-      "categories": [
-        "Vapes"
-      ],
-      "best_discount": 45,
-      "cheapest": {
-        "product": "Asteroid by Borealis Cartridge SLA 1g",
-        "price": 20.0,
-        "original_price": 35.0,
-        "on_sale": true,
-        "discount_pct": 43,
-        "category": "Vapes",
         "dispensary": "Shangri-La Monroe Superstore",
         "url": "https://shangriladispensaries.com"
+      }
+    },
+    {
+      "name": "Firelands Scientific",
+      "deal_count": 7,
+      "dispensaries": [
+        "The Landing - Cincinnati"
+      ],
+      "categories": [
+        "Edibles",
+        "Pre-Rolls",
+        "Vapes"
+      ],
+      "best_discount": 72,
+      "cheapest": {
+        "product": "Firelands Scientific Mixed Berry Sun Bites Gummies 100mg [10pk]",
+        "price": 5.0,
+        "original_price": 18.0,
+        "on_sale": true,
+        "discount_pct": 72,
+        "category": "Edibles",
+        "dispensary": "The Landing - Cincinnati",
+        "url": "https://www.thelandingdispensaries.com"
+      }
+    },
+    {
+      "name": "Butterfly Effect by Grow Ohio",
+      "deal_count": 4,
+      "dispensaries": [
+        "Locals Cannabis - Cincinnati",
+        "The Garden - Camp Washington",
+        "The Landing - Cincinnati"
+      ],
+      "categories": [
+        "Concentrates",
+        "Edibles",
+        "Tinctures"
+      ],
+      "best_discount": 41,
+      "cheapest": {
+        "product": "Tincture (1:1 THC:CBD) 220mg",
+        "price": 20.0,
+        "original_price": 34.0,
+        "on_sale": true,
+        "discount_pct": 41,
+        "category": "Tinctures",
+        "dispensary": "The Garden - Camp Washington",
+        "url": "https://thegardendispo.com/stores/camp-washington-cincinnati"
       }
     },
     {
@@ -107,6 +135,7 @@
       "dispensaries": [
         "Queen City Cannabis - Harrison",
         "Queen City Cannabis - Norwood",
+        "Shangri-La Monroe Superstore",
         "Zips - Central Parkway"
       ],
       "categories": [
@@ -136,7 +165,7 @@
       ],
       "best_discount": 60,
       "cheapest": {
-        "product": "Sunbaked Orange Grove Gummies 20mg [2pk]",
+        "product": "Sunbaked Mixed Berry Gummies 20mg [2pk]",
         "price": 2.0,
         "original_price": 5.0,
         "on_sale": true,
@@ -150,7 +179,6 @@
       "name": "Riviera Creek",
       "deal_count": 3,
       "dispensaries": [
-        "Shangri-La Monroe Superstore",
         "Zips - Central Parkway"
       ],
       "categories": [
@@ -168,95 +196,6 @@
         "category": "Edibles",
         "dispensary": "Zips - Central Parkway",
         "url": "https://saphyredispensary.com/shop/cincinnati-central-parkway/non-medical/"
-      }
-    },
-    {
-      "name": "Firelands Scientific",
-      "deal_count": 2,
-      "dispensaries": [
-        "The Landing - Cincinnati"
-      ],
-      "categories": [
-        "Edibles",
-        "Pre-Rolls"
-      ],
-      "best_discount": 72,
-      "cheapest": {
-        "product": "Firelands Scientific Mixed Berry Sun Bites Gummies 100mg [10pk]",
-        "price": 5.0,
-        "original_price": 18.0,
-        "on_sale": true,
-        "discount_pct": 72,
-        "category": "Edibles",
-        "dispensary": "The Landing - Cincinnati",
-        "url": "https://www.thelandingdispensaries.com"
-      }
-    },
-    {
-      "name": "Belushi's Farm",
-      "deal_count": 2,
-      "dispensaries": [
-        "The Garden - Camp Washington",
-        "The Garden - Sycamore"
-      ],
-      "categories": [
-        "Flower"
-      ],
-      "best_discount": 50,
-      "cheapest": {
-        "product": "Sage 14.15g",
-        "price": 80.0,
-        "original_price": 160.0,
-        "on_sale": true,
-        "discount_pct": 50,
-        "category": "Flower",
-        "dispensary": "The Garden - Camp Washington",
-        "url": "https://thegardendispo.com/stores/camp-washington-cincinnati"
-      }
-    },
-    {
-      "name": "Seeker",
-      "deal_count": 2,
-      "dispensaries": [
-        "Locals Cannabis - Cincinnati"
-      ],
-      "categories": [
-        "Flower",
-        "Pre-Rolls"
-      ],
-      "best_discount": 50,
-      "cheapest": {
-        "product": "Seeker Mind Traveler (SSU) Pre-roll 1g Hybrid",
-        "price": 7.0,
-        "original_price": 14.0,
-        "on_sale": true,
-        "discount_pct": 50,
-        "category": "Pre-Rolls",
-        "dispensary": "Locals Cannabis - Cincinnati",
-        "url": "https://localscannabis.com/stores/locals-dispensary-cincinnati"
-      }
-    },
-    {
-      "name": "Butterfly Effect by Grow Ohio",
-      "deal_count": 2,
-      "dispensaries": [
-        "Locals Cannabis - Cincinnati",
-        "The Garden - Camp Washington"
-      ],
-      "categories": [
-        "Edibles",
-        "Tinctures"
-      ],
-      "best_discount": 41,
-      "cheapest": {
-        "product": "Tincture (1:1 THC:CBD) 220mg",
-        "price": 20.0,
-        "original_price": 34.0,
-        "on_sale": true,
-        "discount_pct": 41,
-        "category": "Tinctures",
-        "dispensary": "The Garden - Camp Washington",
-        "url": "https://thegardendispo.com/stores/camp-washington-cincinnati"
       }
     },
     {
@@ -304,48 +243,25 @@
       }
     },
     {
-      "name": "King City Gardens",
+      "name": "R.O.",
       "deal_count": 2,
       "dispensaries": [
-        "Shangri-La Monroe Superstore",
+        "Shangri-La Cincinnati",
         "The Garden - Camp Washington"
       ],
       "categories": [
-        "Flower",
         "Vapes"
       ],
       "best_discount": 40,
       "cheapest": {
-        "product": "King City Gardens Motorbreath #15 Gold (I) 3.5g",
-        "price": 22.8,
-        "original_price": 38.0,
+        "product": "Roll One Disposable HDBND Clutch (H) 2g",
+        "price": 42.0,
+        "original_price": 70.0,
         "on_sale": true,
         "discount_pct": 40,
-        "category": "Flower",
-        "dispensary": "Shangri-La Monroe Superstore",
+        "category": "Vapes",
+        "dispensary": "Shangri-La Cincinnati",
         "url": "https://shangriladispensaries.com"
-      }
-    },
-    {
-      "name": "Anthos",
-      "deal_count": 2,
-      "dispensaries": [
-        "Queen City Cannabis - Harrison",
-        "Queen City Cannabis - Norwood"
-      ],
-      "categories": [
-        "Pre-Rolls"
-      ],
-      "best_discount": 35,
-      "cheapest": {
-        "product": "Anthos Walkabout 3pk 1.5g Pre-Rolls",
-        "price": 15.6,
-        "original_price": 24.0,
-        "on_sale": true,
-        "discount_pct": 35,
-        "category": "Pre-Rolls",
-        "dispensary": "Queen City Cannabis - Harrison",
-        "url": "https://queenccanna.com"
       }
     },
     {
@@ -388,6 +304,27 @@
         "category": "Flower",
         "dispensary": "Shangri-La Cincinnati",
         "url": "https://shangriladispensaries.com"
+      }
+    },
+    {
+      "name": "Belushi's Farm",
+      "deal_count": 1,
+      "dispensaries": [
+        "The Garden - Sycamore"
+      ],
+      "categories": [
+        "Flower"
+      ],
+      "best_discount": 50,
+      "cheapest": {
+        "product": "Sage 14.15g",
+        "price": 80.0,
+        "original_price": 160.0,
+        "on_sale": true,
+        "discount_pct": 50,
+        "category": "Flower",
+        "dispensary": "The Garden - Sycamore",
+        "url": "https://thegardendispo.com/stores/sycamore-township-cincinnati"
       }
     },
     {
@@ -454,6 +391,69 @@
       }
     },
     {
+      "name": "Seeker",
+      "deal_count": 1,
+      "dispensaries": [
+        "Locals Cannabis - Cincinnati"
+      ],
+      "categories": [
+        "Flower"
+      ],
+      "best_discount": 50,
+      "cheapest": {
+        "product": "Seeker Lotus OG (Buds) 3.5g Indica",
+        "price": 22.5,
+        "original_price": 45.0,
+        "on_sale": true,
+        "discount_pct": 50,
+        "category": "Flower",
+        "dispensary": "Locals Cannabis - Cincinnati",
+        "url": "https://localscannabis.com/stores/locals-dispensary-cincinnati"
+      }
+    },
+    {
+      "name": "Wondergrove",
+      "deal_count": 1,
+      "dispensaries": [
+        "The Garden - Camp Washington"
+      ],
+      "categories": [
+        "Flower"
+      ],
+      "best_discount": 50,
+      "cheapest": {
+        "product": "Chiesel Pie 14.15g",
+        "price": 70.0,
+        "original_price": 140.0,
+        "on_sale": true,
+        "discount_pct": 50,
+        "category": "Flower",
+        "dispensary": "The Garden - Camp Washington",
+        "url": "https://thegardendispo.com/stores/camp-washington-cincinnati"
+      }
+    },
+    {
+      "name": "Borealis",
+      "deal_count": 1,
+      "dispensaries": [
+        "Shangri-La Monroe Superstore"
+      ],
+      "categories": [
+        "Vapes"
+      ],
+      "best_discount": 45,
+      "cheapest": {
+        "product": "Borealis Disposable SLH x LG Live Resin 1g",
+        "price": 30.0,
+        "original_price": 55.0,
+        "on_sale": true,
+        "discount_pct": 45,
+        "category": "Vapes",
+        "dispensary": "Shangri-La Monroe Superstore",
+        "url": "https://shangriladispensaries.com"
+      }
+    },
+    {
       "name": "Doctor Solomon's",
       "deal_count": 1,
       "dispensaries": [
@@ -475,49 +475,28 @@
       }
     },
     {
-      "name": "HEIR",
+      "name": "King City Gardens",
       "deal_count": 1,
       "dispensaries": [
-        "The Landing - Cincinnati"
+        "Shangri-La Monroe Superstore"
       ],
       "categories": [
-        "Vapes"
+        "Flower"
       ],
       "best_discount": 40,
       "cheapest": {
-        "product": "Heir Guava Goddess Disposable 1g",
-        "price": 21.0,
-        "original_price": 35.0,
+        "product": "King City Gardens Motorbreath #15 Gold (I) 3.5g",
+        "price": 22.8,
+        "original_price": 38.0,
         "on_sale": true,
         "discount_pct": 40,
-        "category": "Vapes",
-        "dispensary": "The Landing - Cincinnati",
-        "url": "https://www.thelandingdispensaries.com"
-      }
-    },
-    {
-      "name": "Moxie",
-      "deal_count": 1,
-      "dispensaries": [
-        "Shangri-La Cincinnati"
-      ],
-      "categories": [
-        "Vapes"
-      ],
-      "best_discount": 40,
-      "cheapest": {
-        "product": "Moxie Cartridge BBM 1g",
-        "price": 24.0,
-        "original_price": 40.0,
-        "on_sale": true,
-        "discount_pct": 40,
-        "category": "Vapes",
-        "dispensary": "Shangri-La Cincinnati",
+        "category": "Flower",
+        "dispensary": "Shangri-La Monroe Superstore",
         "url": "https://shangriladispensaries.com"
       }
     },
     {
-      "name": "Professor Cron X",
+      "name": "Redbud Roots",
       "deal_count": 1,
       "dispensaries": [
         "Queen City Cannabis - Norwood"
@@ -527,9 +506,9 @@
       ],
       "best_discount": 40,
       "cheapest": {
-        "product": "Professor Cron X Soft Static 1g Cartridge",
-        "price": 21.6,
-        "original_price": 36.0,
+        "product": "Blue Dream 1g Distillate Cartridge",
+        "price": 24.0,
+        "original_price": 40.0,
         "on_sale": true,
         "discount_pct": 40,
         "category": "Vapes",
@@ -562,19 +541,40 @@
       "name": "The Goods",
       "deal_count": 1,
       "dispensaries": [
-        "Queen City Cannabis - Harrison"
+        "Queen City Cannabis - Norwood"
       ],
       "categories": [
         "Edibles"
       ],
       "best_discount": 40,
       "cheapest": {
-        "product": "The Goods Mango Passion Fruit 10pc 100mg Live Rosin Gummies",
+        "product": "The Goods Strawberry Lemonade 10pc 100mg Live Rosin Gummies",
         "price": 17.4,
         "original_price": 29.0,
         "on_sale": true,
         "discount_pct": 40,
         "category": "Edibles",
+        "dispensary": "Queen City Cannabis - Norwood",
+        "url": "https://queenccanna.com/norwood/"
+      }
+    },
+    {
+      "name": "Anthos",
+      "deal_count": 1,
+      "dispensaries": [
+        "Queen City Cannabis - Harrison"
+      ],
+      "categories": [
+        "Pre-Rolls"
+      ],
+      "best_discount": 35,
+      "cheapest": {
+        "product": "Anthos Walkabout 3pk 1.5g Pre-Rolls",
+        "price": 15.6,
+        "original_price": 24.0,
+        "on_sale": true,
+        "discount_pct": 35,
+        "category": "Pre-Rolls",
         "dispensary": "Queen City Cannabis - Harrison",
         "url": "https://queenccanna.com"
       }
@@ -601,69 +601,6 @@
       }
     },
     {
-      "name": "Eden's Trees",
-      "deal_count": 1,
-      "dispensaries": [
-        "The Garden - Sycamore"
-      ],
-      "categories": [
-        "Vapes"
-      ],
-      "best_discount": 35,
-      "cheapest": {
-        "product": "Mango Cartridge 1g",
-        "price": 26.0,
-        "original_price": 40.0,
-        "on_sale": true,
-        "discount_pct": 35,
-        "category": "Vapes",
-        "dispensary": "The Garden - Sycamore",
-        "url": "https://thegardendispo.com/stores/sycamore-township-cincinnati"
-      }
-    },
-    {
-      "name": "Local Edibles",
-      "deal_count": 1,
-      "dispensaries": [
-        "Queen City Cannabis - Norwood"
-      ],
-      "categories": [
-        "Edibles"
-      ],
-      "best_discount": 35,
-      "cheapest": {
-        "product": "Local Edibles Lemon 10pc 100mg Gummies",
-        "price": 11.7,
-        "original_price": 18.0,
-        "on_sale": true,
-        "discount_pct": 35,
-        "category": "Edibles",
-        "dispensary": "Queen City Cannabis - Norwood",
-        "url": "https://queenccanna.com/norwood/"
-      }
-    },
-    {
-      "name": "Meigs County",
-      "deal_count": 1,
-      "dispensaries": [
-        "The Landing - Cincinnati"
-      ],
-      "categories": [
-        "Concentrates"
-      ],
-      "best_discount": 30,
-      "cheapest": {
-        "product": "Meigs County Wizard Spray Badder Hybrid Concentrate 1g",
-        "price": 31.5,
-        "original_price": 45.0,
-        "on_sale": true,
-        "discount_pct": 30,
-        "category": "Concentrates",
-        "dispensary": "The Landing - Cincinnati",
-        "url": "https://www.thelandingdispensaries.com"
-      }
-    },
-    {
       "name": "CERTIFIED",
       "deal_count": 1,
       "dispensaries": [
@@ -674,9 +611,9 @@
       ],
       "best_discount": 26,
       "cheapest": {
-        "product": "BPOP (Distillate) Cart 1g Hybrid",
-        "price": 29.6,
-        "original_price": 40.0,
+        "product": "Frozen Fusion (Live Liquid Diamonds) Disposable",
+        "price": 48.1,
+        "original_price": 65.0,
         "on_sale": true,
         "discount_pct": 26,
         "category": "Vapes",
@@ -691,16 +628,16 @@
         "Locals Cannabis - Cincinnati"
       ],
       "categories": [
-        "Concentrates"
+        "Pre-Rolls"
       ],
       "best_discount": 26,
       "cheapest": {
-        "product": "Pure Ohio GEL (Live Rosin) Badder 1g Hybrid",
-        "price": 44.4,
-        "original_price": 60.0,
+        "product": "Pure Ohio Cromagnoman Pre Roll Pack (SSU) .5g-2pk 1g Hybrid",
+        "price": 8.88,
+        "original_price": 12.0,
         "on_sale": true,
         "discount_pct": 26,
-        "category": "Concentrates",
+        "category": "Pre-Rolls",
         "dispensary": "Locals Cannabis - Cincinnati",
         "url": "https://localscannabis.com/stores/locals-dispensary-cincinnati"
       }
